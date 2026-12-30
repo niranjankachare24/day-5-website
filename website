@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frame Stories — Wedding & Event Photography</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#2B2B33',
+            taupe: '#8A7F72',
+            alabaster: '#F3F1EE',
+            paper: '#FAF9F7',
+            stoneLine: '#DDD8D0'
+          },
+          fontFamily: {
+            serif: ['Georgia', 'Cambria', 'Times New Roman', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-alabaster text-charcoal font-sans antialiased selection:bg-taupe/25">
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-30 bg-alabaster/95 backdrop-blur border-b border-stoneLine">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#home" class="font-serif text-xl tracking-tight text-charcoal">Frame Stories</a>
+      <nav aria-label="Primary" class="flex items-center gap-5 sm:gap-8 text-sm text-taupe">
+        <a href="#home" class="hover:text-charcoal transition">Home</a>
+        <a href="#portfolio" class="hover:text-charcoal transition">Portfolio</a>
+        <a href="#packages" class="hover:text-charcoal transition">Packages</a>
+        <a href="#contact" class="hover:text-charcoal transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="max-w-6xl mx-auto px-5 pt-10 pb-20">
+      <div class="grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-5 space-y-5">
+          <p class="text-xs uppercase tracking-[0.2em] text-taupe">Sameer • Wedding &amp; Event</p>
+          <h1 class="font-serif text-4xl sm:text-5xl leading-tight text-charcoal">
+            Your moments, kept forever
+          </h1>
+          <p class="text-sm sm:text-base text-taupe leading-relaxed max-w-md">
+            Quiet, unhurried photography focused on real emotion and natural light.
+          </p>
+          <div class="pt-1 flex flex-wrap gap-3">
+            <a href="#portfolio"
+               class="inline-flex items-center justify-center px-6 py-3 text-sm bg-charcoal text-alabaster hover:bg-[#1C1C22] transition focus:outline-none focus:ring-2 focus:ring-taupe">
+              See my work
+            </a>
+            <a href="#contact"
+               class="inline-flex items-center justify-center px-5 py-3 text-sm border border-taupe text-charcoal hover:bg-paper transition">
+              Book a date
+            </a>
+          </div>
+        </div>
+
+        <div class="md:col-span-7">
+          <div class="aspect-[4/3] w-full overflow-hidden bg-paper border border-stoneLine">
+            <img
+              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80"
+              alt="Couple sharing a quiet moment during an outdoor wedding celebration"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (12+ Photos + Category Filter Buttons) -->
+    <section id="portfolio" class="max-w-6xl mx-auto px-5 py-20 border-t border-stoneLine">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-taupe mb-2">Selected Work</p>
+          <h2 class="font-serif text-3xl text-charcoal">Portfolio</h2>
+        </div>
+
+        <!-- Extra Challenge: Category Buttons -->
+        <div id="category-filters" role="group" aria-label="Filter photos by category" class="flex flex-wrap gap-2">
+          <button type="button" data-category="All"
+            class="filter-btn px-4 py-1.5 text-sm border border-charcoal bg-charcoal text-alabaster transition">
+            All
+          </button>
+          <button type="button" data-category="Wedding"
+            class="filter-btn px-4 py-1.5 text-sm border border-stoneLine bg-paper text-charcoal hover:border-taupe transition">
+            Wedding
+          </button>
+          <button type="button" data-category="Portrait"
+            class="filter-btn px-4 py-1.5 text-sm border border-stoneLine bg-paper text-charcoal hover:border-taupe transition">
+            Portrait
+          </button>
+          <button type="button" data-category="Event"
+            class="filter-btn px-4 py-1.5 text-sm border border-stoneLine bg-paper text-charcoal hover:border-taupe transition">
+            Event
+          </button>
+        </div>
+      </div>
+
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="max-w-6xl mx-auto px-5 py-20 border-t border-stoneLine">
+      <div class="mb-10">
+        <p class="text-xs uppercase tracking-[0.2em] text-taupe mb-2">Transparent Pricing</p>
+        <h2 class="font-serif text-3xl text-charcoal">Packages</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Portrait -->
+        <article class="bg-paper border border-stoneLine p-7 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.18em] text-taupe">Session</p>
+            <h3 class="font-serif text-2xl mt-2 text-charcoal">Portrait</h3>
+            <p class="font-serif text-3xl mt-4 text-charcoal">&#8377;4,000</p>
+            <p class="text-sm text-taupe mt-4 pt-4 border-t border-stoneLine">
+              2 hours, 20 photos
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 inline-block text-sm text-charcoal underline underline-offset-4 hover:text-taupe">
+            Enquire for Portrait
+          </a>
+        </article>
+
+        <!-- Event -->
+        <article class="bg-paper border border-stoneLine p-7 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.18em] text-taupe">Celebration</p>
+            <h3 class="font-serif text-2xl mt-2 text-charcoal">Event</h3>
+            <p class="font-serif text-3xl mt-4 text-charcoal">&#8377;15,000</p>
+            <p class="text-sm text-taupe mt-4 pt-4 border-t border-stoneLine">
+              6 hours, 150 photos
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 inline-block text-sm text-charcoal underline underline-offset-4 hover:text-taupe">
+            Enquire for Event
+          </a>
+        </article>
+
+        <!-- Wedding -->
+        <article class="bg-paper border border-taupe p-7 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-[0.18em] text-taupe">Full Story</p>
+            <h3 class="font-serif text-2xl mt-2 text-charcoal">Wedding</h3>
+            <p class="font-serif text-3xl mt-4 text-charcoal">&#8377;60,000</p>
+            <p class="text-sm text-taupe mt-4 pt-4 border-t border-stoneLine">
+              2 days, 500 photos + album
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 inline-block text-sm text-charcoal underline underline-offset-4 hover:text-taupe">
+            Enquire for Wedding
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="max-w-6xl mx-auto px-5 py-20 border-t border-stoneLine">
+      <div class="grid md:grid-cols-12 gap-10">
+        <div class="md:col-span-5 space-y-5">
+          <p class="text-xs uppercase tracking-[0.2em] text-taupe">Get in Touch</p>
+          <h2 class="font-serif text-3xl text-charcoal">Contact</h2>
+          <p class="text-sm text-taupe leading-relaxed">
+            Share your dates and occasion. Sameer replies personally within 24 hours.
+          </p>
+
+          <!-- Social Links -->
+          <div class="pt-2 flex flex-wrap gap-4 text-sm text-charcoal">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-taupe">Instagram</a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-taupe">Pinterest</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-taupe">YouTube</a>
+          </div>
+        </div>
+
+        <form id="enquiry-form" class="md:col-span-7 bg-paper border border-stoneLine p-6 sm:p-8 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="name" class="block text-xs uppercase tracking-wider text-taupe mb-1.5">Your Name</label>
+              <input id="name" name="name" type="text" required placeholder="Ananya Deshmukh"
+                class="w-full px-3.5 py-2.5 bg-alabaster border border-stoneLine text-sm text-charcoal focus:outline-none focus:border-taupe" />
+            </div>
+            <div>
+              <label for="email" class="block text-xs uppercase tracking-wider text-taupe mb-1.5">Email or Phone</label>
+              <input id="email" name="email" type="text" required placeholder="ananya@example.com"
+                class="w-full px-3.5 py-2.5 bg-alabaster border border-stoneLine text-sm text-charcoal focus:outline-none focus:border-taupe" />
+            </div>
+          </div>
+
+          <div>
+            <label for="package" class="block text-xs uppercase tracking-wider text-taupe mb-1.5">Package</label>
+            <select id="package" name="package"
+              class="w-full px-3.5 py-2.5 bg-alabaster border border-stoneLine text-sm text-charcoal focus:outline-none focus:border-taupe">
+              <option value="Portrait — ₹4,000">Portrait — &#8377;4,000</option>
+              <option value="Event — ₹15,000">Event — &#8377;15,000</option>
+              <option value="Wedding — ₹60,000" selected>Wedding — &#8377;60,000</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-xs uppercase tracking-wider text-taupe mb-1.5">Event Date &amp; Notes</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us about your date, venue, and what matters most..."
+              class="w-full px-3.5 py-2.5 bg-alabaster border border-stoneLine text-sm text-charcoal focus:outline-none focus:border-taupe"></textarea>
+          </div>
+
+          <div class="flex items-center justify-between gap-4 pt-1">
+            <button type="submit"
+              class="px-6 py-2.5 text-sm bg-charcoal text-alabaster hover:bg-[#1C1C22] transition">
+              Send Enquiry
+            </button>
+            <p id="form-status" class="text-sm text-[#2E5A44] hidden">Enquiry noted. Sameer will reach out soon.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-stoneLine bg-paper py-8">
+    <div class="max-w-6xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-taupe">
+      <span>14 MG Road, Kolhapur</span>
+      <span class="hidden sm:inline">|</span>
+      <span>+91 98230 11223</span>
+      <span class="hidden sm:inline">|</span>
+      <span>Tue–Sun, 10:00 AM – 7:00 PM</span>
+    </div>
+  </footer>
+
+  <!-- Full-Size Lightbox Modal -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size photo viewer"
+    class="fixed inset-0 z-50 hidden bg-[#141418]/95 text-alabaster flex items-center justify-center p-4">
+    <button id="close-btn" type="button" aria-label="Close popup"
+      class="absolute top-5 right-5 w-11 h-11 flex items-center justify-center text-2xl text-alabaster/80 hover:text-alabaster border border-alabaster/20 hover:border-alabaster/60 transition">
+      &times;
+    </button>
+
+    <button id="prev-btn" type="button" aria-label="Previous photo"
+      class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 flex items-center justify-center text-2xl text-alabaster/80 hover:text-alabaster bg-[#141418]/70 hover:bg-[#141418] border border-alabaster/20 transition">
+      &lsaquo;
+    </button>
+
+    <figure id="lightbox-content" class="max-w-4xl w-full flex flex-col items-center">
+      <img id="lightbox-img" src="" alt="" class="max-h-[76vh] w-auto max-w-full object-contain" />
+      <figcaption id="lightbox-caption" class="mt-4 text-sm text-alabaster/90 text-center tracking-wide"></figcaption>
+    </figure>
+
+    <button id="next-btn" type="button" aria-label="Next photo"
+      class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 flex items-center justify-center text-2xl text-alabaster/80 hover:text-alabaster bg-[#141418]/70 hover:bg-[#141418] border border-alabaster/20 transition">
+      &rsaquo;
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
